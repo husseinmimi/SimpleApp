@@ -1,0 +1,3 @@
+# Check text files out with Unix line endings on every platform. Shell scripts and files
+# that are copied or mounted into Linux containers break with Windows line endings.
+* text=auto eol=lf

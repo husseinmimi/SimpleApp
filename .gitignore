@@ -1,0 +1,20 @@
+# Local settings and secrets - never commit them
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Java
+target/
+
+# Go
+/go/todo-api
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
